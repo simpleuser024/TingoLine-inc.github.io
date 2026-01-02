@@ -1,0 +1,14 @@
+Email: simpleu024@gmail.com
+ Password: simpledimple
+
+Email: friend024@gmail.com
+Password: friendpassword
+
+Email: admin@tingoline.com
+Password: password123
+
+Email: user@tingoline.com
+Password: user123
+
+Email: test@example.com
+Password: test123
